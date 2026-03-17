@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Buddy",
+    "description": "Friendly and playful.",
+    "age": 3,
+    "species": "Dog",
+    "gender": "Male",
+    "location": "Jakarta",
+    "ownerContact": "0812-3456-7890",
+    "image": "Buddy.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Whiskers",
+    "description": "Loves cuddles and naps.",
+    "age": 2,
+    "species": "Cat",
+    "gender": "Female",
+    "location": "Yogyakarta",
+    "ownerContact": "0812-1111-2222",
+    "image": "Whiskers.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Coco",
+    "description": "Lively and loves to chirp.",
+    "age": 1,
+    "species": "Bird",
+    "gender": "Male",
+    "location": "Bali",
+    "ownerContact": "0812-3333-4444",
+    "image": "Coco.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Speedy",
+    "description": "A quiet and easy-going companion.",
+    "age": 5,
+    "species": "Turtle",
+    "gender": "Unknown",
+    "location": "Surabaya",
+    "ownerContact": "0812-5555-6666",
+    "image": "Speedy.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Luna",
+    "description": "Energetic and loyal.",
+    "age": 4,
+    "species": "Dog",
+    "gender": "Female",
+    "location": "Bandung",
+    "ownerContact": "0812-7777-8888",
+    "image": "Luna.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Shadow",
+    "description": "Mysterious and independent.",
+    "age": 3,
+    "species": "Cat",
+    "gender": "Male",
+    "location": "Malang",
+    "ownerContact": "0812-9999-0000",
+    "image": "Shadow.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Goldie",
+    "description": "Graceful swimmer with a shiny coat.",
+    "age": 1,
+    "species": "Fish",
+    "gender": "Unknown",
+    "location": "Semarang",
+    "ownerContact": "0812-1234-5678",
+    "image": "Goldie.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Bella",
+    "description": "Sweet and loves to hop around.",
+    "age": 2,
+    "species": "Rabbit",
+    "gender": "Female",
+    "location": "Medan",
+    "ownerContact": "0812-8765-4321",
+    "image": "Bella.jpg"
+  }
+]
